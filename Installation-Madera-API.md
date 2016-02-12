@@ -74,5 +74,6 @@ Il est temps de de démarrer le projet. Laravel fournit un serveur Web léger. E
 Dans votre navigateur, allez sur l’URL suivante : http://madera.local:8000/
 
 L’utilisateur par défaut est le suivant :
-Adresse e-mail : administrator@madera.local
-Mot de passe : admin
+
+* Adresse e-mail : administrator@madera.local
+* Mot de passe : admin
