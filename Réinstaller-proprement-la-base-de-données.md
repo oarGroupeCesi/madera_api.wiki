@@ -6,7 +6,7 @@ Si vous souhaitez nettoyer votre base de données et relancer tous les contenus 
 php artisan migrate:refresh --seed
 ```
 
-**ATTENTION** : il se peut que composer vous renvoi une erreur quand une nouvelle classe a été généré, si c'est le cas il faudra exécuter cette commande avant :
+**ATTENTION** : il se peut que composer vous renvoie une erreur quand une nouvelle classe a été générée, si c'est le cas il faudra exécuter cette commande avant :
 
 ```
 composer dump-autoload
